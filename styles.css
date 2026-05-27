@@ -1,6 +1,28 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: #7add8f;
     margin: 0;
-    padding: 0;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    
+    background: linear-gradient(135deg, #073ea4, #6d95da, #b3dee8);
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    overflow: hidden;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
 }
